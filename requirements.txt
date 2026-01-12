@@ -1,0 +1,6 @@
+psutil
+
+flask-cors
+
+pytest
+
